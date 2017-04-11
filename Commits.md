@@ -1,13 +1,14 @@
-[TOC levels=1-4 markdown bullet formatted hierarchy]: # "# Contents"
+[TOC levels=1-4 markdown bullet formatted hierarchy]: # "# Inhaltsverzeichnis"
 
-# Contents
-- [TYPE](#type)
-- [TITEL](#titel)
-- [INHALT](#inhalt)
-- [FOOTER](#footer)
-- [Beispiel](#beispiel)
+# Inhaltsverzeichnis
+- [Commitnachricht](#commitnachricht)
+    - [TYPE](#type)
+    - [TITEL](#titel)
+    - [INHALT](#inhalt)
+    - [FOOTER](#footer)
+    - [Beispiel](#beispiel)
 
-
+## Commitnachricht
 Gute Commit Nachrichten erfüllen mindestens 3 wichtige Funktionen:
 *  Erleichtern den Review Prozess
 *  Ermöglicht bessere Release Nachricht
